@@ -93,10 +93,9 @@
 ---
 <div>
   <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Godrulerz&theme=radical" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashishk-c-hrblcz&theme=radical" alt="GitHub Streak" />
   </p>
 </div>
-
 ## 📫 Let's Connect!  
 <p align="center">
   <a href="https://github.com/Godrulerz" target="_blank">
