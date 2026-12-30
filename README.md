@@ -49,23 +49,23 @@ I built one kit to migrate both NgModule and standalone Angular apps to Oracle C
 
 **22 public repositories and 46 stars** across both accounts as of 30 December 2026, excluding forks.
 
-| Profile | Repositories | Stars |
-| --- | ---: | ---: |
-| [@ashishk-c-hrbl](https://github.com/ashishk-c-hrbl?tab=repositories&type=source) | 3 | 1 |
-| [@Godrulerz](https://github.com/Godrulerz?tab=repositories&type=source) | 19 | 45 |
+| <img src="https://skillicons.dev/icons?i=github" width="20" align="middle" alt=""> Profile | <img src="https://api.iconify.design/octicon/repo-16.svg?color=%2358a6ff" width="18" align="middle" alt=""> Repositories | <img src="https://api.iconify.design/octicon/star-fill-16.svg?color=%23e3b341" width="18" align="middle" alt=""> Stars |
+| :--- | :---: | :---: |
+| [<img src="https://avatars.githubusercontent.com/u/304831967?s=88&amp;v=4" width="44" height="44" align="middle" alt=""> &nbsp;@ashishk-c-hrbl](https://github.com/ashishk-c-hrbl?tab=repositories&type=source) | **3** | **1** |
+| [<img src="https://avatars.githubusercontent.com/u/92201366?s=88&amp;v=4" width="44" height="44" align="middle" alt=""> &nbsp;@Godrulerz](https://github.com/Godrulerz?tab=repositories&type=source) | **19** | **45** |
 
 <details>
-<summary><strong>Experience and education</strong></summary>
+<summary><img src="https://api.iconify.design/octicon/briefcase-16.svg?color=%238b9dff" width="20" align="middle" alt=""> <strong>Experience and education</strong></summary>
 
-| Role | Organization | Dates |
-| --- | --- | --- |
-| Apprentice Application Developer | Herbalife | July 2026 – Present |
-| AI Software Developer | Navera Ventures | May 2026 – July 2026 |
-| AI Backend Developer | GDPS Innovation LLP | August 2025 – January 2026 |
-| DevOps Intern | Ingenious-TechWorld | June 2024 – September 2024 |
-| Cybersecurity Intern | PreLabs | June 2023 – September 2023 |
-| Machine Learning Intern | Silicon Institute of Technology | June 2022 – September 2022 |
+| Organization | Role | Dates |
+| :--- | :--- | :--- |
+| <img src="https://www.google.com/s2/favicons?domain=herbalife.com&amp;sz=64" width="32" align="middle" alt=""> &nbsp;Herbalife | Apprentice Application Developer | July 2026 – Present |
+| <img src="https://naveraventures.com/favicon.png" width="32" align="middle" alt=""> &nbsp;Navera Ventures | AI Software Developer | May 2026 – July 2026 |
+| <img src="./assets/gdps-badge.svg" width="32" align="middle" alt=""> &nbsp;GDPS Innovation LLP | AI Backend Developer | August 2025 – January 2026 |
+| <img src="https://www.google.com/s2/favicons?domain=ingenious-tech.com&amp;sz=64" width="32" align="middle" alt=""> &nbsp;Ingenious-TechWorld | DevOps Intern | June 2024 – September 2024 |
+| <img src="./assets/pl-badge.svg" width="32" align="middle" alt=""> &nbsp;PreLabs | Cybersecurity Intern | June 2023 – September 2023 |
+| <img src="https://silicon.ac.in/wp-content/uploads/2023/10/favicon.png" width="32" align="middle" alt=""> &nbsp;Silicon Institute of Technology | Machine Learning Intern | June 2022 – September 2022 |
 
-**Education:** B.E. in Computer Science & Technology, Silicon Institute of Technology, Bhubaneswar (2021 – 2025).
+<img src="https://api.iconify.design/octicon/mortar-board-16.svg?color=%230da996" width="22" align="middle" alt=""> **Education:** B.E. in Computer Science & Technology, Silicon Institute of Technology, Bhubaneswar (2021 – 2025).
 
 </details>

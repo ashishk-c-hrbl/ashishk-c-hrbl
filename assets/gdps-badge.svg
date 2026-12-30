@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <title>GDPS initials</title>
+  <rect x="1" y="1" width="38" height="38" rx="9" fill="#10263b" stroke="#67ddff" stroke-width="2"/>
+  <text x="20" y="25" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#67ddff">GDPS</text>
+</svg>
