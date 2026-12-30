@@ -45,18 +45,18 @@ I built one kit to migrate both NgModule and standalone Angular apps to Oracle C
 | [Shot accuracy dashboard](https://github.com/Godrulerz/accuracy-with-librechat) | Import basketball, archery, or darts data from CSV into a React dashboard. Compare rolling hit rates over **3–30 attempts** with average distance from the target center. |
 | [AI Coach](https://github.com/Godrulerz/AI-Coach-prototype) | Try supportive, challenging, or analytical feedback in a Flask prototype that tracks goals across messages. |
 
-### Public pull requests and issues
+**[Navera Ventures](https://github.com/Navera-LLP) – AI Software Developer** (May – July 2026). I documented this role on my personal GitHub profile in [Godrulerz/Godrulerz#10](https://github.com/Godrulerz/Godrulerz/pull/10) and [Godrulerz/Godrulerz#12](https://github.com/Godrulerz/Godrulerz/pull/12).
+
+### Open Source
 
 Selected contributions from [@Godrulerz](https://github.com/Godrulerz) as of 30 December 2026.
 
 | Pull request or issue | Contribution | Status | Updated |
 | --- | --- | --- | --- |
-| [keploy/keploy#2835](https://github.com/keploy/keploy/issues/2835) | **Keploy Go SDK** – Reported an integer overflow in the frame length calculation. | Open issue | 14 Jan 2026 |
-| [chaicodehq/masterji-feedback#115](https://github.com/chaicodehq/masterji-feedback/issues/115) | **Daily challenges** – Reported that a previously solved challenge could not be retried to extend a streak. | Open issue | 14 Jan 2026 |
-| [chaicodehq/masterji-feedback#114](https://github.com/chaicodehq/masterji-feedback/issues/114) | **Streak recovery** – Reported a blank page when opening a missed day's challenge. | Open issue | 14 Jan 2026 |
-| [Godrulerz/Forgeon-fitness#1](https://github.com/Godrulerz/Forgeon-fitness/pull/1) | **ForgeOn frontend** – Set up the React and TypeScript project with Vite, Tailwind CSS, and ESLint. | Merged PR | 23 Sep 2025 |
-
-**[Navera Ventures](https://github.com/Navera-LLP) – AI Software Developer** (May – July 2026). I documented this role on my personal GitHub profile in [Godrulerz/Godrulerz#10](https://github.com/Godrulerz/Godrulerz/pull/10) and [Godrulerz/Godrulerz#12](https://github.com/Godrulerz/Godrulerz/pull/12).
+| [<img src="https://avatars.githubusercontent.com/u/92252339?s=80&amp;v=4" width="32" align="middle" alt=""> &nbsp;keploy/keploy#2835](https://github.com/keploy/keploy/issues/2835) | **Keploy Go SDK** – Reported an integer overflow in the frame length calculation. | <img src="https://api.iconify.design/octicon/issue-opened-16.svg?color=%233fb950" width="16" align="middle" alt=""> Open issue | 14 Jan 2026 |
+| [<img src="https://avatars.githubusercontent.com/u/205363304?s=80&amp;v=4" width="32" align="middle" alt=""> &nbsp;chaicodehq/masterji-feedback#115](https://github.com/chaicodehq/masterji-feedback/issues/115) | **Daily challenges** – Reported that a previously solved challenge could not be retried to extend a streak. | <img src="https://api.iconify.design/octicon/issue-opened-16.svg?color=%233fb950" width="16" align="middle" alt=""> Open issue | 14 Jan 2026 |
+| [<img src="https://avatars.githubusercontent.com/u/205363304?s=80&amp;v=4" width="32" align="middle" alt=""> &nbsp;chaicodehq/masterji-feedback#114](https://github.com/chaicodehq/masterji-feedback/issues/114) | **Streak recovery** – Reported a blank page when opening a missed day's challenge. | <img src="https://api.iconify.design/octicon/issue-opened-16.svg?color=%233fb950" width="16" align="middle" alt=""> Open issue | 14 Jan 2026 |
+| [<img src="https://avatars.githubusercontent.com/u/92201366?s=88&amp;v=4" width="32" align="middle" alt=""> &nbsp;Godrulerz/Forgeon-fitness#1](https://github.com/Godrulerz/Forgeon-fitness/pull/1) | **ForgeOn frontend** – Set up the React and TypeScript project with Vite, Tailwind CSS, and ESLint. | <img src="https://api.iconify.design/octicon/git-merge-16.svg?color=%23a371f7" width="16" align="middle" alt=""> Merged PR | 23 Sep 2025 |
 
 ## GitHub snapshot
 
