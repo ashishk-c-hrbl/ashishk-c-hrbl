@@ -6,10 +6,10 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/ashishk-c-hrbl">Work GitHub</a> &nbsp; / &nbsp;
-  <a href="https://github.com/Godrulerz">Personal GitHub</a> &nbsp; / &nbsp;
-  <a href="https://linkedin.com/in/ashish-kumar-34169b21a">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:ashishashish.ak56@gmail.com">Email</a>
+  <a href="https://github.com/ashishk-c-hrbl"><img src="https://skillicons.dev/icons?i=github" width="24" align="middle" alt="">&nbsp;Work GitHub</a> &nbsp; / &nbsp;
+  <a href="https://github.com/Godrulerz"><img src="https://skillicons.dev/icons?i=github" width="24" align="middle" alt="">&nbsp;Personal GitHub</a> &nbsp; / &nbsp;
+  <a href="https://linkedin.com/in/ashish-kumar-34169b21a"><img src="https://skillicons.dev/icons?i=linkedin" width="24" align="middle" alt="">&nbsp;LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:ashishashish.ak56@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="24" align="middle" alt="">&nbsp;Email</a>
 </p>
 
 ## Tech stack
