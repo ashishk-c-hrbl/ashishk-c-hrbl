@@ -1,116 +1,47 @@
-<h1 align="center">👋 Hey, I'm Ashish Kumar! </h1>
-<p align="center">
-  🛡️ <strong>About Me</strong><br><br>
-  🔹 <strong>Computer Science Engineer | Cybersecurity & DevOps Enthusiast | AI Developer</strong> 🔹<br><br>
-  Passionate about <strong>building secure systems, cloud automation, and ethical hacking</strong> 🔒☁️<br><br>
-  Love breaking, building, and securing things at scale 🔥
-</p>
+# Hi, I'm Ashish Kumar 👋
 
-## 🔧 Technical Arsenal  
-💻 **Languages:** JavaScript, Python, C, Shell, HTML/CSS  
-⚡ **Frameworks:** FastAPI, Node.js, Django, Spring Boot, Express, jQuery  
-🛠 **Cybersecurity Tools:** Nmap, Metasploit, Burp Suite, Wireshark, Shodan, Nessus  
-🚀 **DevOps & Cloud:** Docker, Kubernetes, Jenkins, AWS, GCP, Cloudflare, Ansible, Terraform, Helm  
-🧠 **Libraries & Databases:** React, TensorFlow, PyTorch, PostgreSQL, MongoDB, Redis  
-🤖 **AI Development:** RAG Pipelines, Fine-Tuning (LLMs), GraphQL, Vector Databases, Graph Neural Networks  
+I'm an **Apprentice Application Developer at Herbalife**. I build tools that help teams migrate legacy applications to Angular. My AI backend work includes asynchronous Python services with FastAPI and retrieval-augmented generation (RAG) pipelines.
 
-<br>
+[Work GitHub](https://github.com/ashishk-c-hrbl) | [Personal GitHub](https://github.com/Godrulerz) | [LinkedIn](https://linkedin.com/in/ashish-kumar-34169b21a) | [Email](mailto:ashishashish.ak56@gmail.com)
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" height="30" alt="javascript logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="fastapi logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-plain.svg" height="30" alt="shell logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" height="30" alt="html5 logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" height="30" alt="css3 logo" />
-  
-  <br><br>
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain.svg" height="30" alt="nodejs logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="30" alt="spring boot logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-plain.svg" height="30" alt="jquery logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="30" alt="tensorflow logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="30" alt="pytorch logo" />
+## Angular migration tools
 
-  <br><br>
+### [Single sign-on migration kit](https://github.com/ashishk-c-hrbl/workflows)
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" height="30" alt="docker logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="30" alt="kubernetes logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="30" alt="jenkins logo" />
-  <img width="13" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="30" alt="gcp logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" height="30" alt="cloudflare logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="30" alt="ansible logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="30" alt="terraform logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" height="30" alt="helm logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain.svg" height="30" alt="postgresql logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-plain.svg" height="30" alt="mongodb logo" />
-  <img width="13" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-plain.svg" height="30" alt="redis logo" />
-</div>
+I built a [five-agent workflow](https://github.com/ashishk-c-hrbl/workflows/tree/master/agents) that checks an app for legacy login code and proposes a migration to Oracle Cloud single sign-on. A developer approves the plan before the agents apply, review, and verify the changes.
 
----
+The kit compiled on **Angular 7, 15, and 22**. The [verification report](https://github.com/ashishk-c-hrbl/workflows/blob/master/skills/angular-oci-sso/MAINTENANCE.md#verified-2026-12-02) records **31 passing tests**: 14 for authentication, 9 for migration checks and installation, and 8 for workflow controls.
 
-## 🎓 Education  
-🎓 **Silicon Institute of Technology, Bhubaneswar** 📅 *2021 – 2025* | **B.E. in Computer Science & Technology**  
+### [Oracle ADF to Angular 18+](https://github.com/ashishk-c-hrbl/Custom-Agents/blob/main/Adf-UI_Angular.agent.md)
 
----
-## 💼 Experience
+I wrote an agent that maps legacy Oracle ADF screens to Angular components and typed forms. Its parity checklist compares validation, permissions, navigation, and save behavior in both versions using the same test data and user role.
 
-🔹 **Apprentice Application Developer** @ Herbalife *(July 2026 – Present)*  
-🔹 **AI Software Developer** @ Navera Ventures *(May 2026 – July 2026)*  
-🔹 **AI Backend Developer** @ GDPS Innovation LLP *(August 2025 – January 2026)*  
-🔹 **DevOps Intern** @ Ingenious-TechWorld *(June 2024 – September 2024)*  
-🔹 **Cybersecurity Intern** @ PreLabs *(June 2023 – September 2023)*  
-🔹 **Machine Learning Intern** @ Silicon Institute of Technology *(June 2022 – September 2022)*
+## Personal projects
 
+- **[ForgeOn](https://github.com/Godrulerz/Forgeon-fitness)** connects [8 body composition and endurance assessments](https://github.com/Godrulerz/Forgeon-fitness/blob/main/backend/src/controllers/hrfPython.controller.js) to Python calculators through a Node.js API. Three endurance tests have built-in timers, including the 12-minute Cooper test.
+- **[Shot accuracy dashboard](https://github.com/Godrulerz/accuracy-with-librechat)** turns CSV logs from basketball, archery, and darts into React charts. Coaches can compare rolling hit rates over **3–30 attempts** with the average distance from the target center.
+- **[AI Coach](https://github.com/Godrulerz/AI-Coach-prototype)** is a Flask prototype that tracks an athlete's goals across messages. Athletes can choose supportive, challenging, or analytical feedback.
+- **[Vaniish](https://github.com/Godrulerz/Vaniish)** is a Rust CLI that generates a local development certificate for multiple domains in one command. The [project README](https://github.com/Godrulerz/Vaniish#about) reports a Debian binary **under 4 MB**.
 
----
+## GitHub snapshot
 
-## 📈 GitHub Analytics
----
-<div>
-  <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ashishk-c-hrbl&theme=radical" alt="GitHub Streak" />
-  </p>
-</div>
-## 📫 Let's Connect!  
-<p align="center">
-  <a href="https://github.com/Godrulerz" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://linkedin.com/in/ashish-kumar-34169b21a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:ashishashish.ak56@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+Public repositories and stars received as of 30 December 2026, excluding forks.
 
----
+| Profile | Repositories | Stars |
+| --- | ---: | ---: |
+| [@ashishk-c-hrbl](https://github.com/ashishk-c-hrbl?tab=repositories&type=source) | 3 | 1 |
+| [@Godrulerz](https://github.com/Godrulerz?tab=repositories&type=source) | 19 | 45 |
+| **Total** | **22** | **46** |
 
-<p align="center"> <strong>Let's break steriotypes and secure the world together!</strong> 💻🔒</p>
+## Experience
+
+| Role | Organization | Dates |
+| --- | --- | --- |
+| Apprentice Application Developer | Herbalife | July 2026 – Present |
+| AI Software Developer | Navera Ventures | May 2026 – July 2026 |
+| AI Backend Developer | GDPS Innovation LLP | August 2025 – January 2026 |
+| DevOps Intern | Ingenious-TechWorld | June 2024 – September 2024 |
+| Cybersecurity Intern | PreLabs | June 2023 – September 2023 |
+| Machine Learning Intern | Silicon Institute of Technology | June 2022 – September 2022 |
+
+**Education:** B.E. in Computer Science & Technology, Silicon Institute of Technology, Bhubaneswar (2021 – 2025).
