@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 258" width="880" height="258"
+     role="img" aria-labelledby="title description" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace"
+     font-size="20" fill="#e7efff">
+  <title id="title">Angular single sign-on migration</title>
+  <desc id="description">Five agents check the app, plan the changes, pause for developer approval, then migrate, review, and verify. The kit compiled on Angular 7, 15, and 22, with 31 passing tests.</desc>
+  <defs>
+    <linearGradient id="signal" gradientUnits="userSpaceOnUse" x1="75" x2="805">
+      <stop stop-color="#5debd8"/><stop offset=".4" stop-color="#ffcb74"/><stop offset=".68" stop-color="#c498ff"/><stop offset="1" stop-color="#5defb2"/>
+    </linearGradient>
+    <g id="node" stroke="currentColor" fill="#101932">
+      <circle r="32" stroke-width="9" stroke-opacity=".15"/>
+      <circle r="28" stroke-width="2"/>
+    </g>
+    <path id="arrow" d="M-4-5 1 0-4 5" stroke="#7989ae" fill="none" stroke-width="2"/>
+  </defs>
+  <style>
+    #still:target * { animation: none }
+    .pulse { fill: none; stroke: currentColor; stroke-width: 2; opacity: 0 }
+    .icon { stroke: currentColor; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round }
+    @media (prefers-reduced-motion: no-preference) {
+      .type { animation: type var(--time, .35s) steps(var(--n)) var(--at) backwards }
+      .pulse { animation: pulse 8s ease-out var(--arrival) infinite }
+      .packet { animation: travel 8s linear infinite }
+    }
+    @keyframes type {
+      from { clip-path: inset(-15% 100% -15% 0) fill-box }
+      to { clip-path: inset(-15% 0 -15% 0) fill-box }
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1 }
+      15%, 100% { transform: scale(1.55); opacity: 0 }
+    }
+    /* Hold the signal at the developer's approval gate before migration. */
+    @keyframes travel {
+      0% { stroke-dashoffset: 12 }
+      30%, 45% { stroke-dashoffset: -280 }
+      90%, 100% { stroke-dashoffset: -718 }
+    }
+  </style>
+  <rect x="1" y="1" width="878" height="256" rx="20" fill="#0b1023" stroke="#34456b" stroke-width="2"/>
+  <g font-size="19">
+    <text class="type" x="29" y="38" style="--n:29;--at:0s;--time:.75s"><tspan fill="#62f8ce">5 agents</tspan> + <tspan fill="#ffcb74">developer approval</tspan></text>
+    <text class="type" x="851" y="38" text-anchor="end" fill="#b9c9ff" style="--n:19;--at:.8s;--time:.55s">Angular 7 / 15 / 22</text>
+  </g>
+  <g transform="translate(0 103)" text-anchor="middle">
+    <path d="M75 0H805" stroke="#3a4869" stroke-width="3"/>
+    <use href="#arrow" x="148"/><use href="#arrow" x="294"/><use href="#arrow" x="440"/>
+    <use href="#arrow" x="586"/><use href="#arrow" x="732"/>
+    <path class="packet" d="M75 0H805" stroke="url(#signal)" stroke-linecap="round" stroke-width="5" stroke-dasharray="24 806"/>
+    <g transform="translate(75 0)" color="#61e3ff" style="--arrival:0s">
+      <use href="#node"/>
+      <circle class="pulse" r="28"/>
+      <g class="icon"><circle cx="-3" cy="-3" r="9"/><path d="M4 4 13 13"/></g>
+      <text class="type" y="61" style="--n:5;--at:.3s">Check</text>
+    </g>
+    <g transform="translate(221 0)" color="#93acff" style="--arrival:1.2s">
+      <use href="#node"/>
+      <circle class="pulse" r="28"/>
+      <path class="icon" d="M-11-8h1m6 0h15M-11 0h1m6 0h15M-11 8h1m6 0h10"/>
+      <text class="type" y="61" style="--n:4;--at:.6s">Plan</text>
+    </g>
+    <g transform="translate(367 0)" color="#ffcb74" style="--arrival:2.4s">
+      <use href="#node"/>
+      <circle class="pulse" r="28"/>
+      <path class="icon" d="M0-14 12-9V0Q12 9 0 15Q-12 9-12 0V-9Z M-5 0-1 4 6-4"/>
+      <text class="type" y="61" fill="currentColor" style="--n:7;--at:.9s">Approve</text>
+    </g>
+    <g transform="translate(513 0)" color="#ce9cff" style="--arrival:4.8s">
+      <use href="#node"/>
+      <circle class="pulse" r="28"/>
+      <path class="icon" d="M-8-7-15 0-8 7M8-7 15 0 8 7M3-12-3 12"/>
+      <text class="type" y="61" style="--n:7;--at:1.2s">Migrate</text>
+    </g>
+    <g transform="translate(659 0)" color="#ff92cc" style="--arrival:6s">
+      <use href="#node"/>
+      <circle class="pulse" r="28"/>
+      <g class="icon"><path d="M-15 0Q0-19 15 0Q0 19-15 0Z"/><circle r="4"/></g>
+      <text class="type" y="61" style="--n:6;--at:1.5s">Review</text>
+    </g>
+    <g transform="translate(805 0)" color="#56f3b8" style="--arrival:7.2s">
+      <use href="#node"/>
+      <circle class="pulse" r="28"/>
+      <path class="icon" d="M-12 0-4 8 12-9"/>
+      <text class="type" y="61" style="--n:6;--at:1.8s">Verify</text>
+    </g>
+  </g>
+  <rect x="20" y="186" width="840" height="54" rx="12" fill="#060b1a"/>
+  <rect x="634" y="186" width="226" height="54" rx="12" fill="#103531"/>
+  <g text-anchor="middle" font-weight="bold">
+    <text class="type" x="108" y="220" style="--n:7;--at:2.1s" fill="#67ddff">14 auth</text>
+    <text x="209" y="220" fill="#8696be">+</text>
+    <text class="type" x="301" y="220" style="--n:5;--at:2.45s" fill="#c3a2ff">9 CLI</text>
+    <text x="393" y="220" fill="#8696be">+</text>
+    <text class="type" x="493" y="220" style="--n:7;--at:2.8s" fill="#ffb57b">8 hooks</text>
+    <text x="599" y="220" fill="#8696be">=</text>
+    <text class="type" x="747" y="220" style="--n:9;--at:3.15s" fill="#65ffcb">31 passed</text>
+  </g>
+</svg>

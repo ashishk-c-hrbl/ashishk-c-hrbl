@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 492" width="880" height="492"
+     role="img" aria-labelledby="title description" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace"
+     font-size="20" fill="#e7efff" xml:space="preserve">
+  <title id="title">Ashish Kumar | Developer terminal</title>
+  <desc id="description">Apprentice Application Developer at Herbalife. An ASCII laptop runs a build, test, and learn loop beside a terminal showing my stack, projects, experience, and public GitHub activity.</desc>
+  <defs>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#4bf5cf"/><stop offset=".5" stop-color="#657bff"/><stop offset="1" stop-color="#fa7de8"/>
+    </linearGradient>
+    <linearGradient id="name">
+      <stop stop-color="#f4fcff"/><stop offset=".55" stop-color="#8deaff"/><stop offset="1" stop-color="#c4a1ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#553fb2" stop-opacity=".44"/><stop offset="1" stop-color="#553fb2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b4abff" opacity=".18"/>
+    </pattern>
+  </defs>
+  <style>
+    text { white-space: pre; font-variant-ligatures: none }
+    #still:target * { animation: none }
+    .caret { fill: #54ffd0; opacity: 0 }
+    .command { fill: #67fbd1; font-weight: bold }
+    .one { --offset: .75s }
+    .two { --offset: 1.55s }
+    .three { --offset: 2.35s }
+    .one tspan { fill: #67ddff }
+    .two tspan { fill: #c3a2ff }
+    .three tspan { fill: #ffb57b }
+    @media (prefers-reduced-motion: no-preference) {
+      .type { animation: type var(--time, .45s) steps(var(--n)) var(--at) backwards }
+      .caret { animation: cursor var(--time, .45s) steps(var(--n)) var(--at) }
+      .prompt { animation: blink 1.1s steps(1) 3.1s infinite backwards }
+      .steam { animation: rise 2.8s ease-in-out infinite }
+      .run { animation: run 3.6s steps(1) 2.4s infinite backwards }
+      /* Five six-second pages. Reset each line while its page is hidden. */
+      .page { animation: page 30s linear var(--start) infinite }
+      .page text { animation: print 30s steps(var(--n)) calc(var(--start) + var(--offset, 0s)) infinite backwards }
+      .progress { transform-origin: left; transform-box: fill-box; animation: progress 6s linear infinite }
+    }
+    @keyframes type {
+      from { clip-path: inset(-15% 100% -15% 0) fill-box }
+      to { clip-path: inset(-15% 0 -15% 0) fill-box }
+    }
+    @keyframes cursor {
+      from { opacity: 1; transform: translateX(0) }
+      to { opacity: 1; transform: translateX(calc(var(--n) * 1ch)) }
+    }
+    @keyframes blink { 0%, 100% { opacity: 0 } 50% { opacity: 1 } }
+    @keyframes rise {
+      0% { opacity: 0; transform: translateY(5px) }
+      45% { opacity: 1 }
+      100% { opacity: 0; transform: translateY(-7px) }
+    }
+    @keyframes run {
+      0% { transform: translateY(0) }
+      33.33% { transform: translateY(18px) }
+      66.67% { transform: translateY(36px) }
+    }
+    @keyframes page { 0%, 19% { opacity: 1 } 20%, 100% { opacity: 0 } }
+    @keyframes print {
+      0%, 25%, 100% { clip-path: inset(-15% 100% -15% 0) fill-box }
+      2.5%, 24% { clip-path: inset(-15% 0 -15% 0) fill-box }
+    }
+    @keyframes progress { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+  </style>
+
+  <rect x="1" y="1" width="878" height="490" rx="22" fill="#0b1023" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="29" cy="26" r="6" fill="#ff739d"/>
+  <circle cx="51" cy="26" r="6" fill="#ffca69"/>
+  <circle cx="73" cy="26" r="6" fill="#55f3bd"/>
+  <g fill="#b6c6e8" font-size="17">
+    <text x="103" y="32">~/profile</text>
+    <text x="810" y="32">main</text>
+  </g>
+  <g fill="none" stroke="#bf9bff" stroke-width="2">
+    <path d="M778 21v10m0-4q16 0 16-6"/>
+    <circle cx="778" cy="18" r="3"/><circle cx="778" cy="34" r="3"/><circle cx="794" cy="18" r="3"/>
+  </g>
+  <path d="M2 51H878" stroke="#283452"/>
+  <g transform="translate(36 0)">
+    <g transform="translate(0 97)" style="--n:8;--at:.1s">
+      <text class="type command">$ whoami</text>
+      <rect class="caret" y="-.8em" width=".15em" height="1em"/>
+    </g>
+    <g transform="translate(-3 159)" font-size="53" font-weight="bold" style="--n:12;--at:.6s;--time:.7s">
+      <text class="type" fill="url(#name)">Ashish Kumar</text>
+      <rect class="caret" y="-.8em" width=".1em" height=".95em"/>
+    </g>
+    <g transform="translate(0 204)" style="--n:32;--at:1.4s;--time:1.1s">
+      <text class="type">Apprentice Application Developer</text>
+      <rect class="caret" y="-.8em" width=".15em" height="1em"/>
+    </g>
+    <g transform="translate(0 237)" fill="#65efca" font-weight="bold" style="--n:11;--at:2.55s">
+      <text class="type">@ Herbalife</text>
+      <rect class="caret" y="-.8em" width=".15em" height="1em"/>
+      <rect class="prompt" x="11.5ch" width="12" height="3"/>
+    </g>
+  </g>
+
+  <ellipse cx="651" cy="165" rx="226" ry="147" fill="url(#glow)"/>
+  <rect x="448" y="55" width="414" height="216" fill="url(#dots)"/>
+  <g transform="translate(478 76)" font-size="18" fill="#a5baff">
+    <text>.------------------------------.</text>
+    <text y="18">| <tspan fill="#ff85bb">o</tspan> <tspan fill="#ffcd7a">o</tspan> <tspan fill="#56f6c2">o</tspan>              ashish.py |</text>
+    <text y="36">|------------------------------|</text>
+    <text y="54">|                   #          |</text>
+    <text y="72">|                   #          |</text>
+    <text y="90">|                   #  <tspan fill="#ffcb77">.----.</tspan>  |</text>
+    <text y="108">|                   #  <tspan fill="#ffcb77">|    |]</tspan> |</text>
+    <text y="126">|                   #  <tspan fill="#ffcb77">'----'</tspan>  |</text>
+    <text y="144">'------------------------------'</text>
+    <text x="-1ch" y="162">/:::::::::::::[____]:::::::::::::\</text>
+    <text x="-1ch" y="180">'--------------------------------'</text>
+    <g class="steam" fill="#ffb892">
+      <text x="24ch" y="54">( (</text>
+      <text x="25ch" y="72">) )</text>
+    </g>
+    <text class="type" x="2ch" y="54" style="--n:14;--at:.2s"><tspan fill="#ff91cd">while</tspan> <tspan fill="#eaf4ff">curious:</tspan></text>
+    <g fill="#66e5ff">
+      <text class="type" x="6ch" y="72" style="--n:7;--at:.8s">build()</text>
+      <text class="type" x="6ch" y="90" style="--n:6;--at:1.4s">test()</text>
+      <text class="type" x="6ch" y="108" style="--n:7;--at:2s">learn()</text>
+    </g>
+    <text class="run" x="4ch" y="72" fill="#63ffd6">&gt;</text>
+  </g>
+
+  <rect x="22" y="278" width="836" height="192" rx="14" fill="#060b1a" stroke="#303f65"/>
+  <path d="M43 333H837" stroke="#263453"/>
+  <rect x="660" y="305" width="172" height="5" rx="2.5" fill="#263453"/>
+  <rect class="progress" x="660" y="305" width="172" height="5" rx="2.5" fill="url(#edge)"/>
+  <path d="M49 357V434" stroke="#3c4d73" stroke-width="2"/>
+  <circle cx="49" cy="357" r="4" fill="#67ddff"/>
+  <circle cx="49" cy="395" r="4" fill="#c3a2ff"/>
+  <circle cx="49" cy="434" r="4" fill="#ffb57b"/>
+  <g transform="translate(68 0)">
+    <g class="page" style="--start:0s">
+      <text class="command" x="-25" y="316" style="--n:17">$ profile --stack</text>
+      <text class="one" y="364" style="--n:48"><tspan>API + CLI</tspan>        Python / FastAPI / Flask / Rust</text>
+      <text class="two" y="402" style="--n:55"><tspan>Web</tspan>              TypeScript / Angular / React / Node.js</text>
+      <text class="three" y="441" style="--n:59"><tspan>Data + ops</tspan>       PostgreSQL / MongoDB / Docker / Kubernetes</text>
+    </g>
+    <g class="page" opacity="0" style="--start:6s">
+      <text class="command" x="-25" y="316" style="--n:20">$ profile --projects</text>
+      <text class="one" y="364" style="--n:52"><tspan>Migration</tspan>        Angular SSO / Oracle ADF to Angular</text>
+      <text class="two" y="402" style="--n:51"><tspan>Sports</tspan>           ForgeOn / Shot accuracy / AI Coach</text>
+      <text class="three" y="441" style="--n:57"><tspan>CLI</tspan>              Vaniish / local development certificates</text>
+    </g>
+    <g class="page" opacity="0" style="--start:12s">
+      <text class="command" x="-25" y="316" style="--n:17">$ profile --roles</text>
+      <text class="one" y="364" style="--n:61"><tspan>2026 - present</tspan>   Herbalife / Apprentice Application Developer</text>
+      <text class="two" y="402" style="--n:56"><tspan>2026</tspan>             Navera Ventures / AI Software Developer</text>
+      <text class="three" y="441" style="--n:59"><tspan>2025 - 2026</tspan>      GDPS Innovation LLP / AI Backend Developer</text>
+    </g>
+    <g class="page" opacity="0" style="--start:18s">
+      <text class="command" x="-25" y="316" style="--n:23">$ profile --internships</text>
+      <text class="one" y="364" style="--n:45"><tspan>2024</tspan>             DevOps / Ingenious-TechWorld</text>
+      <text class="two" y="402" style="--n:40"><tspan>2023</tspan>             Cybersecurity / PreLabs</text>
+      <text class="three" y="441" style="--n:53"><tspan>2022</tspan>             Machine Learning / Silicon Institute</text>
+    </g>
+    <g class="page" opacity="0" style="--start:24s">
+      <text class="command" x="-25" y="316" style="--n:18">$ profile --github</text>
+      <text class="one" y="364" style="--n:43"><tspan>@Godrulerz</tspan>       19 public repos / 45 stars</text>
+      <text class="two" y="402" style="--n:40"><tspan>@ashishk-c-hrbl</tspan>  3 public repos / 1 star</text>
+      <text class="three" y="441" style="--n:53"><tspan>30 Dec 2026</tspan>      22 repos / 46 stars (forks excluded)</text>
+    </g>
+  </g>
+</svg>

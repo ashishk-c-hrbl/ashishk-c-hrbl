@@ -1,32 +1,16 @@
-<div align="center">
-<h1>Ashish Kumar</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.svg#still">
+    <img src="./assets/profile.svg" width="100%" alt="Ashish Kumar, Apprentice Application Developer at Herbalife. Angular migrations, Python backends, and applied AI.">
+  </picture>
+</h1>
 
-<p>
-  <strong>Apprentice Application Developer at Herbalife</strong><br>
-  <samp>Angular migrations &nbsp;/&nbsp; Python backends &nbsp;/&nbsp; Applied AI</samp>
-</p>
-
-<pre aria-hidden="true">
-.------------------------------.
-| o o o              ashish.py |
-|------------------------------|
-| while curious:    #   ( (    |
-|     build()       #    ) )   |
-|     test()        #  .----.  |
-|     learn()       #  |    |] |
-|                   #  '----'  |
-'------------------------------'
-/:::::::::::::[____]:::::::::::::\
-'--------------------------------'
-</pre>
-
-<p>
+<p align="center">
   <a href="https://github.com/ashishk-c-hrbl">Work GitHub</a> &nbsp; / &nbsp;
   <a href="https://github.com/Godrulerz">Personal GitHub</a> &nbsp; / &nbsp;
   <a href="https://linkedin.com/in/ashish-kumar-34169b21a">LinkedIn</a> &nbsp; / &nbsp;
   <a href="mailto:ashishashish.ak56@gmail.com">Email</a>
 </p>
-</div>
 
 ## Tech stack
 
@@ -42,9 +26,14 @@ I build migration tools for Angular teams and asynchronous APIs with Python and 
 
 ## Featured build: [Angular single sign-on](https://github.com/ashishk-c-hrbl/workflows)
 
-Older Angular apps use NgModules, while newer ones can use standalone components. I built one migration kit for both. Its [five agents](https://github.com/ashishk-c-hrbl/workflows/tree/master/agents) check for legacy login code, propose a plan, and wait for developer approval before applying and verifying the switch to Oracle Cloud single sign-on.
+I built one kit to migrate both NgModule and standalone Angular apps to Oracle Cloud single sign-on. Its [five agents](https://github.com/ashishk-c-hrbl/workflows/tree/master/agents) check for legacy login code and draft a plan. A developer approves the plan before the agents apply, review, and verify the changes.
 
-> **[31 tests passed](https://github.com/ashishk-c-hrbl/workflows/blob/master/skills/angular-oci-sso/MAINTENANCE.md#verified-2026-12-02)** across authentication (14), migration and installation (9), and workflow controls (8). The kit compiled on **Angular 7, 15, and 22**.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/sso-flow.svg#still">
+  <img src="./assets/sso-flow.svg" width="100%" alt="Migration flow: check, plan, pause for developer approval, migrate, review, and verify.">
+</picture>
+
+**[31 tests passed](https://github.com/ashishk-c-hrbl/workflows/blob/master/skills/angular-oci-sso/MAINTENANCE.md#verified-2026-12-02)** across authentication (14), migration and installation (9), and workflow controls (8). The kit compiled on **Angular 7, 15, and 22**.
 
 ## Project index
 
