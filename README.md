@@ -6,10 +6,10 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/ashishk-c-hrbl" title="Work GitHub"><img src="https://skillicons.dev/icons?i=github" width="24" align="middle" alt="Work GitHub"></a> &nbsp;
-  <a href="https://github.com/Godrulerz" title="Personal GitHub"><img src="https://skillicons.dev/icons?i=github" width="24" align="middle" alt="Personal GitHub"></a> &nbsp;
-  <a href="https://linkedin.com/in/ashish-kumar-34169b21a"><img src="https://skillicons.dev/icons?i=linkedin" width="24" align="middle" alt="LinkedIn"></a> &nbsp;
-  <a href="mailto:ashishashish.ak56@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="24" align="middle" alt="Email"></a>
+  <a href="https://github.com/ashishk-c-hrbl" title="Work GitHub"><img src="https://skillicons.dev/icons?i=github" width="48" align="middle" alt="Work GitHub"></a> &nbsp;
+  <a href="https://github.com/Godrulerz" title="Personal GitHub"><img src="https://skillicons.dev/icons?i=github" width="48" align="middle" alt="Personal GitHub"></a> &nbsp;
+  <a href="https://linkedin.com/in/ashish-kumar-34169b21a"><img src="https://skillicons.dev/icons?i=linkedin" width="48" align="middle" alt="LinkedIn"></a> &nbsp;
+  <a href="mailto:ashishashish.ak56@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" align="middle" alt="Email"></a>
 </p>
 
 ## Tech stack
