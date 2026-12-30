@@ -81,7 +81,8 @@
 ---
 
 ## 💼 Experience  
-🔹 **AI Software Developer** @ Navera Ventures *(May 2026 - Present)*  
+🔹 **Apprentice Application developer** @ Herbalife *(July 2026 - Present)*
+🔹 **AI Software Developer** @ Navera Ventures *(May 2026 - July 20206)*  
 🔹 **AI Backend Developer** @ GDPS Innovation LLP *(August 2025 - January 2026)*  
 🔹 **DevOps Intern** @ Ingenious-TechWorld *(June 2024 – September 2024)*  
 🔹 **Cybersecurity Intern** @ PreLabs *(June 2023 – September 2023)*  
