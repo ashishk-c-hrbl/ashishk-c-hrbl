@@ -79,14 +79,15 @@
 🎓 **Silicon Institute of Technology, Bhubaneswar** 📅 *2021 – 2025* | **B.E. in Computer Science & Technology**  
 
 ---
+## 💼 Experience
 
-## 💼 Experience  
-🔹 **Apprentice Application developer** @ Herbalife *(July 2026 - Present)*
-🔹 **AI Software Developer** @ Navera Ventures *(May 2026 - July 20206)*  
-🔹 **AI Backend Developer** @ GDPS Innovation LLP *(August 2025 - January 2026)*  
+🔹 **Apprentice Application Developer** @ Herbalife *(July 2026 – Present)*  
+🔹 **AI Software Developer** @ Navera Ventures *(May 2026 – July 2026)*  
+🔹 **AI Backend Developer** @ GDPS Innovation LLP *(August 2025 – January 2026)*  
 🔹 **DevOps Intern** @ Ingenious-TechWorld *(June 2024 – September 2024)*  
 🔹 **Cybersecurity Intern** @ PreLabs *(June 2023 – September 2023)*  
-🔹 **Machine Learning Intern** @ Silicon Institute of Technology *(June 2022 – September 2022)*  
+🔹 **Machine Learning Intern** @ Silicon Institute of Technology *(June 2022 – September 2022)*
+
 
 ---
 
