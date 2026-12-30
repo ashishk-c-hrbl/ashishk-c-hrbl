@@ -12,7 +12,7 @@
   <a href="mailto:ashishashish.ak56@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" align="middle" alt="Email"></a>
 </p>
 
-## Tech stack
+## 🔧 Technical Arsenal
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,fastapi,flask,rust" width="180" alt="APIs and command-line tools: Python, FastAPI, Flask, Rust" title="Python, FastAPI, Flask, Rust">
@@ -23,6 +23,13 @@
 </p>
 
 I build migration tools for Angular teams and asynchronous APIs with Python and FastAPI. My AI work includes retrieval-augmented generation (RAG) pipelines and coaching tools that remember an athlete's goals.
+
+💻 **Languages:** JavaScript, Python, C, Shell, HTML/CSS<br>
+⚡ **Frameworks:** FastAPI, Node.js, Django, Spring Boot, Express, jQuery<br>
+🛠 **Cybersecurity Tools:** Nmap, Metasploit, Burp Suite, Wireshark, Shodan, Nessus<br>
+🚀 **DevOps & Cloud:** Docker, Kubernetes, Jenkins, AWS, GCP, Cloudflare, Ansible, Terraform, Helm<br>
+🧠 **Libraries & Databases:** React, TensorFlow, PyTorch, PostgreSQL, MongoDB, Redis<br>
+🤖 **AI Development:** RAG Pipelines, Fine-Tuning (LLMs), GraphQL, Vector Databases, Graph Neural Networks
 
 ## Featured build: [Angular single sign-on](https://github.com/ashishk-c-hrbl/workflows)
 
@@ -58,14 +65,14 @@ Selected contributions from [@Godrulerz](https://github.com/Godrulerz) as of 30 
 | [<img src="https://avatars.githubusercontent.com/u/205363304?s=80&amp;v=4" width="32" align="middle" alt="chaicodehq/masterji-feedback#114">](https://github.com/chaicodehq/masterji-feedback/issues/114 "chaicodehq/masterji-feedback#114") | **Streak recovery** – Reported a blank page when opening a missed day's challenge. | <img src="https://api.iconify.design/octicon/issue-opened-16.svg?color=%233fb950" width="16" align="middle" alt=""> Open issue | 14 Jan 2026 |
 | [<img src="https://avatars.githubusercontent.com/u/92201366?s=88&amp;v=4" width="32" align="middle" alt="Godrulerz/Forgeon-fitness#1">](https://github.com/Godrulerz/Forgeon-fitness/pull/1 "Godrulerz/Forgeon-fitness#1") | **ForgeOn frontend** – Set up the React and TypeScript project with Vite, Tailwind CSS, and ESLint. | <img src="https://api.iconify.design/octicon/git-merge-16.svg?color=%23a371f7" width="16" align="middle" alt=""> Merged PR | 23 Sep 2025 |
 
-## GitHub snapshot
+## 📈 GitHub Analytics
 
-**22 public repositories and 46 stars** across both accounts as of 30 December 2026, excluding forks.
+As of 30 December 2026, my two accounts have **22 public repositories** and **46 stars**, excluding forks. I've also filed **4 public issues** and had **18 public pull requests merged**, including profile updates.
 
-| <img src="https://skillicons.dev/icons?i=github" width="20" align="middle" alt=""> Profile | <img src="https://api.iconify.design/octicon/repo-16.svg?color=%2358a6ff" width="18" align="middle" alt=""> Repositories | <img src="https://api.iconify.design/octicon/star-fill-16.svg?color=%23e3b341" width="18" align="middle" alt=""> Stars |
-| :--- | :---: | :---: |
-| [<img src="https://avatars.githubusercontent.com/u/304831967?s=88&amp;v=4" width="44" height="44" align="middle" alt=""> &nbsp;@ashishk-c-hrbl](https://github.com/ashishk-c-hrbl?tab=repositories&type=source) | **3** | **1** |
-| [<img src="https://avatars.githubusercontent.com/u/92201366?s=88&amp;v=4" width="44" height="44" align="middle" alt=""> &nbsp;@Godrulerz](https://github.com/Godrulerz?tab=repositories&type=source) | **19** | **45** |
+| <img src="https://skillicons.dev/icons?i=github" width="20" align="middle" alt=""> Profile | <img src="https://api.iconify.design/octicon/repo-16.svg?color=%2358a6ff" width="18" align="middle" alt=""> Repositories | <img src="https://api.iconify.design/octicon/star-fill-16.svg?color=%23e3b341" width="18" align="middle" alt=""> Stars | Contribution streaks |
+| :--- | :---: | :---: | :---: |
+| [<img src="https://avatars.githubusercontent.com/u/304831967?s=88&amp;v=4" width="44" height="44" align="middle" alt=""> &nbsp;@ashishk-c-hrbl](https://github.com/ashishk-c-hrbl?tab=repositories&type=source) | **3** | **1** | [<img src="https://github-readme-streak-stats.herokuapp.com/?user=ashishk-c-hrbl&amp;theme=radical" width="400" alt="Contributions and streaks for ashishk-c-hrbl">](https://github.com/ashishk-c-hrbl) |
+| [<img src="https://avatars.githubusercontent.com/u/92201366?s=88&amp;v=4" width="44" height="44" align="middle" alt=""> &nbsp;@Godrulerz](https://github.com/Godrulerz?tab=repositories&type=source) | **19** | **45** | [<img src="https://github-readme-streak-stats.herokuapp.com/?user=Godrulerz&amp;theme=radical" width="400" alt="Contributions and streaks for Godrulerz">](https://github.com/Godrulerz) |
 
 <details>
 <summary><img src="https://api.iconify.design/octicon/briefcase-16.svg?color=%238b9dff" width="20" align="middle" alt=""> <strong>Experience and education</strong></summary>
